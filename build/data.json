@@ -1,0 +1,173 @@
+{
+    "events": [
+        {
+            "duration": 4,
+            "location": "МИЭМ",
+            "start": 1780740000,
+            "title": "Защита проекта"
+        },
+        {
+            "duration": 1,
+            "location": "Парк у дома",
+            "start": 1780812000,
+            "title": "Бег на 1 км"
+        },
+        {
+            "duration": 3,
+            "location": "pokra",
+            "start": 1780815600,
+            "title": "Lecture"
+        },
+        {
+            "duration": 1,
+            "location": "МИЭМ",
+            "start": 1780906200,
+            "title": "АИП"
+        },
+        {
+            "duration": 1,
+            "location": "МИЭМ",
+            "start": 1780912800,
+            "title": "ИКСС"
+        },
+        {
+            "duration": 3,
+            "location": "МИЭМ",
+            "start": 1780918800,
+            "title": "МАТАН"
+        },
+        {
+            "duration": 3,
+            "location": "МИЭМ",
+            "start": 1780999200,
+            "title": "МАТАН_вт"
+        },
+        {
+            "duration": 1,
+            "location": "Покра",
+            "start": 1781079000,
+            "title": "ENGL"
+        },
+        {
+            "duration": 1,
+            "location": "МИЭМ",
+            "start": 1781085600,
+            "title": "КРИПТА лекция"
+        },
+        {
+            "duration": 3,
+            "location": "МИЭМ",
+            "start": 1781091600,
+            "title": "Физика лекция"
+        },
+        {
+            "duration": 3,
+            "location": "МИЭМ",
+            "start": 1781165400,
+            "title": "ENGL_тест"
+        },
+        {
+            "duration": 1,
+            "location": "МИЭМ",
+            "start": 1781251800,
+            "title": "История"
+        },
+        {
+            "duration": 1,
+            "location": "МИЭМ",
+            "start": 1781258400,
+            "title": "Физика семинар"
+        },
+        {
+            "duration": 3,
+            "location": "Митино",
+            "start": 1781276400,
+            "title": "Кино"
+        },
+        {
+            "duration": 3,
+            "location": "МИЭМ",
+            "start": 1781338200,
+            "title": "АИП семинар"
+        }
+    ],
+    "tasks": [
+        {
+            "complexity": 2,
+            "deadline": 1777842000,
+            "dependencies": [],
+            "duration_hours": 1,
+            "id": 1005,
+            "is_done": false,
+            "priority": 0,
+            "tag": "домашка",
+            "title": "ДЗ по англу"
+        },
+        {
+            "complexity": 4,
+            "deadline": 1780740000,
+            "dependencies": [],
+            "duration_hours": 3,
+            "id": 1006,
+            "is_done": false,
+            "priority": 3,
+            "tag": "защиты",
+            "title": "Защитить проект"
+        },
+        {
+            "complexity": 1,
+            "deadline": 1780743600,
+            "dependencies": [],
+            "duration_hours": 1,
+            "id": 1010,
+            "is_done": false,
+            "priority": 0,
+            "tag": "прочее",
+            "title": "Глянуть телеграмм"
+        },
+        {
+            "complexity": 2,
+            "deadline": 1780999200,
+            "dependencies": [],
+            "duration_hours": 1,
+            "id": 1003,
+            "is_done": false,
+            "priority": 1,
+            "tag": "домашка",
+            "title": "ДЗ по матану"
+        },
+        {
+            "complexity": 2,
+            "deadline": 1781079000,
+            "dependencies": [],
+            "duration_hours": 1,
+            "id": 1004,
+            "is_done": true,
+            "priority": 0,
+            "tag": "домашка",
+            "title": "ДЗ по англу"
+        },
+        {
+            "complexity": 5,
+            "deadline": 1781092800,
+            "dependencies": [],
+            "duration_hours": 6,
+            "id": 1002,
+            "is_done": false,
+            "priority": 3,
+            "tag": "лабы",
+            "title": "Лаба по иксс"
+        },
+        {
+            "complexity": 3,
+            "deadline": 1781341200,
+            "dependencies": [],
+            "duration_hours": 3,
+            "id": 1001,
+            "is_done": false,
+            "priority": 2,
+            "tag": "домашка",
+            "title": "ДЗ по АИПу"
+        }
+    ]
+}

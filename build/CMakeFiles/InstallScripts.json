@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Project_jira/build/cmake_install.cmake",
+		"C:/Project_jira/build/_deps/doctest-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libcore_logic.a CMakeFiles/core_logic.dir/src/Models.cpp.obj CMakeFiles/core_logic.dir/src/ScheduleManager.cpp.obj CMakeFiles/core_logic.dir/src/timeAnalyzer.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libcore_logic.a
